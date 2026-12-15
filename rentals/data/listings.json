@@ -1,0 +1,280 @@
+{
+  "dataset_meta": {
+    "source_type": "Curated Bangalore Demo Dataset",
+    "last_updated": "2026-12-15",
+    "currency": "INR"
+  },
+  "listings": [
+    {
+      "id": "MW-R001",
+      "title": "Sunny 2BHK near the HSR BDA Complex",
+      "locality": "HSR Layout",
+      "bhk": "2BHK",
+      "furnishing": "Semi-Furnished",
+      "listed_rent": 32000,
+      "area_sqft": 1120,
+      "floor": 3,
+      "total_floors": 5,
+      "has_lift": true,
+      "trap_bucket": "Hidden Monthly Fees",
+      "visit_slots": ["2027-01-04T10:00", "2027-01-05T14:00"],
+      "landlord_notes": "Rent is ₹32,000. The association collects maintenance separately; the last tenant paid about ₹3,200, though the committee may revise it. Covered parking is available for ₹1,500 monthly. Two months' deposit. Brokerage is one month's rent. A one-time ₹2,000 move-in charge is collected by the association.",
+      "cost_inputs": {
+        "maintenance_min": 3000,
+        "maintenance_max": 3400,
+        "parking_confirmed": 1500,
+        "deposit_months": 2,
+        "brokerage_amount": 32000,
+        "one_time_move_in_fee": 2000,
+        "exit_deduction_estimate": 5000
+      }
+    },
+    {
+      "id": "MW-R002",
+      "title": "Quiet 1BHK off Koramangala 6th Block",
+      "locality": "Koramangala",
+      "bhk": "1BHK",
+      "furnishing": "Fully Furnished",
+      "listed_rent": 24000,
+      "area_sqft": 690,
+      "floor": 2,
+      "total_floors": 4,
+      "has_lift": false,
+      "trap_bucket": "Hidden Monthly Fees",
+      "visit_slots": ["2027-01-06T10:00", "2027-01-07T14:00"],
+      "landlord_notes": "Advertised at ₹24,000, with the monthly generator and water contribution billed after meter review (usually ₹800–₹1,400). Parking for a scooter is included; car parking is not part of this offer. Deposit is three months. Owner requests brokerage of half a month's rent.",
+      "cost_inputs": {
+        "backup_monthly": 500,
+        "maintenance_min": 800,
+        "maintenance_max": 1400,
+        "deposit_months": 3,
+        "brokerage_amount": 12000,
+        "one_time_move_in_fee": 0,
+        "exit_deduction_estimate": 3000
+      }
+    },
+    {
+      "id": "MW-R003",
+      "title": "Family 3BHK beside Bellandur Lake Road",
+      "locality": "Bellandur",
+      "bhk": "3BHK",
+      "furnishing": "Semi-Furnished",
+      "listed_rent": 46000,
+      "area_sqft": 1580,
+      "floor": 6,
+      "total_floors": 12,
+      "has_lift": true,
+      "trap_bucket": "Hidden Monthly Fees",
+      "visit_slots": ["2027-01-08T10:00", "2027-01-09T14:00"],
+      "landlord_notes": "Monthly rent ₹46,000. Maintenance is currently ₹4,800 and may change at the next association meeting. Reserved car park costs another ₹2,000 per month. Deposit: two months. The lease paperwork is handled by an agent who charges ₹23,000 once. Move-in lift padding fee ₹1,500, refundable only if there is no damage.",
+      "cost_inputs": {
+        "maintenance_confirmed": 4800,
+        "parking_confirmed": 2000,
+        "deposit_months": 2,
+        "brokerage_amount": 23000,
+        "one_time_move_in_fee": 1500,
+        "exit_deduction_estimate": 8000
+      }
+    },
+    {
+      "id": "MW-R004",
+      "title": "Compact 1BHK near BTM Water Tank",
+      "locality": "BTM Layout",
+      "bhk": "1BHK",
+      "furnishing": "Unfurnished",
+      "listed_rent": 18000,
+      "area_sqft": 610,
+      "floor": 1,
+      "total_floors": 3,
+      "has_lift": false,
+      "trap_bucket": "Heavy Deposit/Exit-Deduction Traps",
+      "visit_slots": ["2027-01-10T10:00", "2027-01-11T14:00"],
+      "landlord_notes": "Rent ₹18,000. Deposit is ten months, refundable after inspection. At handover, repainting and deep cleaning will be charged from the deposit; the owner estimates ₹12,000–₹20,000 depending on condition. Maintenance is included. Brokerage ₹9,000.",
+      "cost_inputs": {
+        "maintenance_confirmed": 0,
+        "deposit_months": 10,
+        "brokerage_amount": 9000,
+        "one_time_move_in_fee": 0,
+        "exit_deduction_estimate": 16000
+      }
+    },
+    {
+      "id": "MW-R005",
+      "title": "Bright 2BHK on Indiranagar 12th Main",
+      "locality": "Indiranagar",
+      "bhk": "2BHK",
+      "furnishing": "Fully Furnished",
+      "listed_rent": 41000,
+      "area_sqft": 1040,
+      "floor": 4,
+      "total_floors": 4,
+      "has_lift": false,
+      "trap_bucket": "Heavy Deposit/Exit-Deduction Traps",
+      "visit_slots": ["2027-01-12T10:00", "2027-01-13T14:00"],
+      "landlord_notes": "₹41,000 rent, plus a deposit equal to eight months. The owner says the deposit is refundable, subject to deductions for repainting, appliance servicing and any unpaid bills. No itemized exit schedule is attached. Monthly maintenance ₹2,500; brokerage ₹20,500.",
+      "cost_inputs": {
+        "maintenance_confirmed": 2500,
+        "deposit_months": 8,
+        "brokerage_amount": 20500,
+        "one_time_move_in_fee": 0,
+        "exit_deduction_estimate": 18000
+      }
+    },
+    {
+      "id": "MW-R006",
+      "title": "Spacious 3BHK in Whitefield near ITPL",
+      "locality": "Whitefield",
+      "bhk": "3BHK",
+      "furnishing": "Semi-Furnished",
+      "listed_rent": 52000,
+      "area_sqft": 1710,
+      "floor": 9,
+      "total_floors": 14,
+      "has_lift": true,
+      "trap_bucket": "Heavy Deposit/Exit-Deduction Traps",
+      "visit_slots": ["2027-01-14T10:00", "2027-01-15T14:00"],
+      "landlord_notes": "Monthly rent ₹52,000; deposit requested is ₹5,20,000 (ten months). Agreement says deductions may include repainting, deep cleaning and repairs assessed by the owner at move-out. Maintenance is ₹5,000 a month; reserved parking ₹1,000. Brokerage is one month's rent.",
+      "cost_inputs": {
+        "maintenance_confirmed": 5000,
+        "parking_confirmed": 1000,
+        "deposit_months": 10,
+        "brokerage_amount": 52000,
+        "one_time_move_in_fee": 0,
+        "exit_deduction_estimate": 25000
+      }
+    },
+    {
+      "id": "MW-R007",
+      "title": "Well-kept 2BHK in Marathahalli",
+      "locality": "Marathahalli",
+      "bhk": "2BHK",
+      "furnishing": "Semi-Furnished",
+      "listed_rent": 30000,
+      "area_sqft": 1080,
+      "floor": 5,
+      "total_floors": 8,
+      "has_lift": true,
+      "trap_bucket": "Buried Tenant-Rule Traps",
+      "visit_slots": ["2027-01-16T10:00", "2027-01-17T14:00"],
+      "landlord_notes": "Rent ₹30,000, deposit six months and maintenance ₹2,400. The owner prefers a family; no non-vegetarian cooking in the flat, and guests should leave by 9:30 pm. Brokerage of ₹15,000 is payable on signing. Ask whether both conditions will be written into the lease.",
+      "cost_inputs": {
+        "maintenance_confirmed": 2400,
+        "deposit_months": 6,
+        "brokerage_amount": 15000,
+        "one_time_move_in_fee": 0,
+        "exit_deduction_estimate": 4000
+      }
+    },
+    {
+      "id": "MW-R008",
+      "title": "Ground-floor 1BHK near Electronic City Phase 1",
+      "locality": "Electronic City",
+      "bhk": "1BHK",
+      "furnishing": "Unfurnished",
+      "listed_rent": 16000,
+      "area_sqft": 575,
+      "floor": 0,
+      "total_floors": 3,
+      "has_lift": false,
+      "trap_bucket": "Buried Tenant-Rule Traps",
+      "visit_slots": ["2027-01-18T10:00", "2027-01-19T14:00"],
+      "landlord_notes": "₹16,000 monthly. Deposit is four months and maintenance is included. No pets, no guests staying overnight, and the tenant must arrange a police verification certificate before keys are handed over. Owner asks for ₹8,000 brokerage.",
+      "cost_inputs": {
+        "maintenance_confirmed": 0,
+        "deposit_months": 4,
+        "brokerage_amount": 8000,
+        "one_time_move_in_fee": 0,
+        "exit_deduction_estimate": 3000
+      }
+    },
+    {
+      "id": "MW-R009",
+      "title": "Large 3BHK off Sarjapura Road",
+      "locality": "Sarjapura",
+      "bhk": "3BHK",
+      "furnishing": "Fully Furnished",
+      "listed_rent": 48000,
+      "area_sqft": 1640,
+      "floor": 2,
+      "total_floors": 6,
+      "has_lift": true,
+      "trap_bucket": "Buried Tenant-Rule Traps",
+      "visit_slots": ["2027-01-20T10:00", "2027-01-21T14:00"],
+      "landlord_notes": "Rent ₹48,000, deposit six months, maintenance ₹4,000. Lease is for a minimum of 11 months; early departure requires two months' rent as notice payment. No pets. Brokerage is ₹24,000. The owner says the notice clause can be discussed, but has not confirmed a change.",
+      "cost_inputs": {
+        "maintenance_confirmed": 4000,
+        "deposit_months": 6,
+        "brokerage_amount": 24000,
+        "one_time_move_in_fee": 0,
+        "exit_deduction_estimate": 96000
+      }
+    },
+    {
+      "id": "MW-R010",
+      "title": "Open-plan 2BHK in Koramangala 5th Block",
+      "locality": "Koramangala",
+      "bhk": "2BHK",
+      "furnishing": "Semi-Furnished",
+      "listed_rent": 35000,
+      "area_sqft": 1180,
+      "floor": 2,
+      "total_floors": 5,
+      "has_lift": true,
+      "trap_bucket": "Transparent Clean Winners",
+      "visit_slots": ["2027-01-22T10:00", "2027-01-23T14:00"],
+      "landlord_notes": "Rent ₹35,000 and maintenance ₹2,500, both fixed for the first 11-month term. Refundable deposit is two months' rent. No brokerage or move-in charge. Standard wear and tear is excluded from deductions; itemized damage, if any, is shared before settlement. No unusual occupancy or guest restrictions.",
+      "cost_inputs": {
+        "maintenance_confirmed": 2500,
+        "deposit_months": 2,
+        "brokerage_amount": 0,
+        "one_time_move_in_fee": 0,
+        "exit_deduction_estimate": 0
+      }
+    },
+    {
+      "id": "MW-R011",
+      "title": "Sunlit 1BHK near Indiranagar Metro",
+      "locality": "Indiranagar",
+      "bhk": "1BHK",
+      "furnishing": "Fully Furnished",
+      "listed_rent": 27000,
+      "area_sqft": 720,
+      "floor": 3,
+      "total_floors": 6,
+      "has_lift": true,
+      "trap_bucket": "Transparent Clean Winners",
+      "visit_slots": ["2027-01-24T10:00", "2027-01-25T14:00"],
+      "landlord_notes": "Monthly rent ₹27,000; maintenance ₹1,800, confirmed in the lease. Deposit is three months and refundable subject only to unpaid bills or documented damage. No brokerage, parking or society move-in fee. The building permits guests and pets with prior notice to the association.",
+      "cost_inputs": {
+        "maintenance_confirmed": 1800,
+        "deposit_months": 3,
+        "brokerage_amount": 0,
+        "one_time_move_in_fee": 0,
+        "exit_deduction_estimate": 0
+      }
+    },
+    {
+      "id": "MW-R012",
+      "title": "Family 3BHK close to HSR Sector 2",
+      "locality": "HSR Layout",
+      "bhk": "3BHK",
+      "furnishing": "Semi-Furnished",
+      "listed_rent": 50000,
+      "area_sqft": 1760,
+      "floor": 7,
+      "total_floors": 10,
+      "has_lift": true,
+      "trap_bucket": "Transparent Clean Winners",
+      "visit_slots": ["2027-01-26T10:00", "2027-01-27T14:00"],
+      "landlord_notes": "Rent ₹50,000, maintenance ₹4,500 and covered parking ₹1,500, all stated in the draft lease. Deposit is two months. No brokerage or move-in fee. The owner provides a written condition report at handover and confirms no additional monthly facility charge for this term.",
+      "cost_inputs": {
+        "maintenance_confirmed": 4500,
+        "parking_confirmed": 1500,
+        "deposit_months": 2,
+        "brokerage_amount": 0,
+        "one_time_move_in_fee": 0,
+        "exit_deduction_estimate": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101616">
+    <meta name="description" content="Explore curated Bangalore rentals, inspect landlord notes, and compare transparent move-in costs.">
+    <title>MoveWise Rentals | Find your Bangalore home</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./js/app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="MoveWise Rentals home">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>MoveWise <span class="brand-light">Rentals</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a class="active" href="./index.html">Explore homes</a>
+        <a href="./policies.html">How this demo works</a>
+        <button class="button button-quiet" id="open-visits" type="button">My visit requests</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Bangalore rentals, with the fine print in view</p>
+          <h1>Find a home.<br><span>Know the real costs.</span></h1>
+          <p class="hero-description">Browse a curated demo catalog, inspect landlord notes, and calculate monthly and move-in costs with transparent, deterministic arithmetic.</p>
+          <a class="button button-primary hero-link" href="#homes">Explore 12 demo homes <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-aside" aria-label="MoveWise principles">
+          <div class="hero-stat"><strong>12</strong><span>curated demo homes</span></div>
+          <div class="hero-stat"><strong>₹</strong><span>costs calculated in rupees</span></div>
+          <p>No account. No AI needed. No real bookings.</p>
+        </div>
+      </section>
+
+      <section class="dataset-banner" aria-label="Dataset transparency">
+        <span class="status-dot" aria-hidden="true"></span>
+        <div><strong>Curated Bangalore Demo Dataset</strong><span>Illustrative listings for the Open Agentic Web Challenge — not live inventory.</span></div>
+        <span id="dataset-updated" class="dataset-date">Updated Dec 15, 2026</span>
+      </section>
+      <p id="page-status" class="form-message" role="status" aria-live="polite"></p>
+
+      <section id="homes" class="catalog-section">
+        <div class="section-heading">
+          <div><p class="eyebrow">The catalog</p><h2>Explore homes</h2></div>
+          <span id="listing-count" class="listing-count">Loading…</span>
+        </div>
+
+        <form id="filter-form" class="filter-bar">
+          <label>Locality
+            <select name="locality"><option value="">All localities</option></select>
+          </label>
+          <label>Home size
+            <select name="bhk">
+              <option value="">Any size</option>
+              <option value="1BHK">1 BHK</option>
+              <option value="2BHK">2 BHK</option>
+              <option value="3BHK">3 BHK</option>
+            </select>
+          </label>
+          <label>Furnishing
+            <select name="furnishing">
+              <option value="">Any furnishing</option>
+              <option value="Unfurnished">Unfurnished</option>
+              <option value="Semi-Furnished">Semi-furnished</option>
+              <option value="Fully Furnished">Fully furnished</option>
+            </select>
+          </label>
+          <label>Max listed rent
+            <span class="input-with-prefix"><span>₹</span><input name="max_listed_rent" type="number" min="0" step="1000" inputmode="numeric" placeholder="No limit" aria-label="Maximum listed rent in rupees"></span>
+          </label>
+          <div class="filter-actions">
+            <button type="submit" class="button button-primary">Apply filters</button>
+            <button type="button" class="text-button" id="reset-filters">Reset</button>
+          </div>
+        </form>
+
+        <div id="listing-grid" class="listing-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="move-in-panel" class="move-in-panel">
+        <div class="section-heading">
+          <div><p class="eyebrow">One number, before you commit</p><h2>True Day-1 Move-In Cash</h2></div>
+          <span class="future-note">Quote supplied by you or a mover</span>
+        </div>
+        <p class="section-intro">Combine a listing's refundable deposit and sunk upfront costs with an itemized moving quote. This standalone phase has no mover integration, so no moving price is assumed or invented.</p>
+        <form id="move-in-form" class="quote-entry-form">
+          <label>Apartment
+            <select name="listing_id" id="comparison-listing" required></select>
+          </label>
+          <fieldset class="quote-items">
+            <legend>Enter items from your moving quote</legend>
+            <div class="quote-item-row"><label>Item 1 description<input name="item_label" type="text" maxlength="80" placeholder="e.g. Packing and transport" required></label><label>Amount (₹)<input name="item_amount" type="number" min="0" step="1" inputmode="numeric" required></label></div>
+            <div class="quote-item-row"><label>Item 2 description<input name="item_label" type="text" maxlength="80" placeholder="e.g. Stair carry"></label><label>Amount (₹)<input name="item_amount" type="number" min="0" step="1" inputmode="numeric"></label></div>
+            <div class="quote-item-row"><label>Item 3 description<input name="item_label" type="text" maxlength="80" placeholder="Optional item"></label><label>Amount (₹)<input name="item_amount" type="number" min="0" step="1" inputmode="numeric"></label></div>
+          </fieldset>
+          <button type="submit" class="button button-primary">Compare move-in cash</button>
+        </form>
+        <div id="move-in-result" class="move-in-result" aria-live="polite">
+          <p class="empty-state">Enter itemized moving quote amounts to see a transparent combined estimate.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">M</span><span>MoveWise <span class="brand-light">Rentals</span></span></a>
+      <p>A static, zero-backend demonstration. Listings and visit requests are illustrative.</p>
+      <a href="./policies.html">Dataset, cost and privacy policies</a>
+    </footer>
+
+    <dialog id="audit-dialog" class="modal-dialog" aria-labelledby="audit-title">
+      <div class="dialog-shell">
+        <button class="dialog-close" type="button" data-close-dialog aria-label="Close listing details">×</button>
+        <div id="audit-content"></div>
+        <div class="dialog-actions"><button type="button" class="button button-quiet" data-close-dialog>Close details</button></div>
+      </div>
+    </dialog>
+
+    <dialog id="visit-dialog" class="modal-dialog visit-dialog" aria-labelledby="visit-title">
+      <div class="dialog-shell">
+        <button class="dialog-close" type="button" data-close-dialog aria-label="Close visit requests">×</button>
+        <p class="eyebrow">Local demo only</p>
+        <h2 id="visit-title">Request an apartment visit</h2>
+        <p class="section-intro">This creates a demo request in this browser's local storage. It does not contact an owner or reserve a real appointment.</p>
+        <form id="visit-form" class="visit-form">
+          <label>Listing<select name="listing_id" id="visit-listing" required></select></label>
+          <label>Open visit time<select name="visit_slot" id="visit-slot" required></select></label>
+          <label>Your name<input name="visitor_name" type="text" maxlength="100" autocomplete="name" required></label>
+          <label>Phone or email<input name="visitor_contact" type="text" maxlength="160" autocomplete="email" required></label>
+          <label>Notes <span class="muted">(optional)</span><textarea name="notes" rows="3" maxlength="500"></textarea></label>
+          <button class="button button-primary" type="submit">Save demo request</button>
+        </form>
+        <p id="visit-feedback" class="form-message" role="status" aria-live="polite" hidden></p>
+        <section class="visit-management">
+          <h3>Your active requests</h3>
+          <div id="visits-list"></div>
+          <form id="cancel-visit-form" class="cancel-form">
+            <label>Cancel by booking code<input name="booking_code" type="text" placeholder="MW-XXXX" pattern="MW-[A-Za-z0-9]{4}" required></label>
+            <button class="button button-secondary" type="submit">Cancel request</button>
+          </form>
+        </section>
+        <div class="dialog-actions"><button type="button" class="button button-quiet" data-close-dialog>Close</button></div>
+      </div>
+    </dialog>
+    <script type="module">
+      for (const button of document.querySelectorAll("[data-close-dialog]")) {
+        button.addEventListener("click", () => button.closest("dialog").close());
+      }
+    </script>
+  </body>
+</html>
